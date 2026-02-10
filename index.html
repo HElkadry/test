@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cozy Habit Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero card">
+        <p class="eyebrow">daily ritual ✨</p>
+        <h1>Cozy Habit Tracker</h1>
+        <p>Build gentle consistency with soft colors, happy clicks, and streak rewards.</p>
+      </header>
+
+      <section class="stats" aria-label="Habit stats">
+        <article class="card stat-pill">
+          <h2>Today</h2>
+          <p id="todayProgress" class="value">0 / 0</p>
+        </article>
+        <article class="card stat-pill">
+          <h2>Current Streak</h2>
+          <p id="currentStreak" class="value">0 days</p>
+        </article>
+        <article class="card stat-pill">
+          <h2>Best Streak</h2>
+          <p id="bestStreak" class="value">0 days</p>
+        </article>
+      </section>
+
+      <section class="card habits" aria-label="Habit list">
+        <div class="habit-header">
+          <h2>Today's Habits</h2>
+          <button id="resetBtn" class="ghost">Reset Today</button>
+        </div>
+        <ul id="habitList"></ul>
+      </section>
+
+      <section class="card rewards" aria-live="polite">
+        <h2>Streak Rewards</h2>
+        <div id="rewardRail" class="reward-rail"></div>
+        <p id="rewardMessage" class="reward-message">Complete habits to unlock cozy rewards 🌸</p>
+      </section>
+    </main>
+
+    <template id="habitItemTemplate">
+      <li class="habit-item">
+        <button class="habit-toggle" type="button" aria-pressed="false"></button>
+      </li>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
